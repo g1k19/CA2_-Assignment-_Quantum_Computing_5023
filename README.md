@@ -46,8 +46,13 @@ These experiments demonstrate the fundamental concepts of quantum computing, inc
 
 ---
 **Author:** Jivan Bhagvat Kadam
+---
 **PRN:** 2503033111905023
+---
 **Course:** Introduction to Quantum Computing  
+---
 **University:** Dr. Babasaheb Ambedkar Technological University, Lonere  
+---
 **Branch:** Computer Science and Engineering  
+---
 **Academic Year:** 2026–27
