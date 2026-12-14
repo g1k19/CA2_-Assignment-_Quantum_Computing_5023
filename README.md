@@ -45,6 +45,8 @@ This repository contains the implementation of the CA2 assignment on **Introduct
 These experiments demonstrate the fundamental concepts of quantum computing, including single-qubit operations, multi-qubit states, quantum measurements, entanglement and quantum correlations.
 
 ---
+**Author:** Jivan Bhagvat Kadam
+**PRN:** 2503033111905023
 **Course:** Introduction to Quantum Computing  
 **University:** Dr. Babasaheb Ambedkar Technological University, Lonere  
 **Branch:** Computer Science and Engineering  
